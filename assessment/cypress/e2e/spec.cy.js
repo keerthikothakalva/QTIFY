@@ -1,7 +1,7 @@
 describe("Buildout Qtify v2", () => {
     beforeEach(() => {
-      cy.visit("https://vercel.com/keerthikothakalva1729s-projects/qtify1/BFZByjURWTmh6s9VgwfH9FL7U9C5");
-      // cy.visit("https://vercel.com/keerthikothakalva1729s-projects/qtify1/BFZByjURWTmh6s9VgwfH9FL7U9C5");
+      cy.visit("https://qtify1-keerthikothakalva1729s-projects.vercel.app/");
+      // cy.visit("https://qtify1-keerthikothakalva1729s-projects.vercel.app/");
     });
     describe("Navbar", () => {
     it("Should contain logo, search bar, and a button", () => {

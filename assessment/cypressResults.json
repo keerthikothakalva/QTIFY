@@ -40,7 +40,7 @@
     "numTestsKeptInMemory": 0,
     "platform": "linux",
     "pageLoadTimeout": 60000,
-    "port": 46483,
+    "port": 46339,
     "projectId": null,
     "redirectionLimit": 20,
     "reporter": "spec",
@@ -108,7 +108,7 @@
     "cypressInternalEnv": "production"
   },
   "cypressVersion": "13.17.0",
-  "endedTestsAt": "2025-11-27T14:34:47.204Z",
+  "endedTestsAt": "2025-11-28T08:23:52.765Z",
   "osName": "linux",
   "osVersion": "Ubuntu - ",
   "runs": [
@@ -116,21 +116,112 @@
       "error": null,
       "reporter": "spec",
       "reporterStats": {
-        "suites": 2,
-        "tests": 1,
+        "suites": 7,
+        "tests": 14,
         "passes": 0,
         "pending": 0,
-        "failures": 1,
-        "start": "2025-11-27T14:34:46.522Z",
-        "end": "2025-11-27T14:34:47.212Z",
-        "duration": 690
+        "failures": 14,
+        "start": "2025-11-28T08:21:46.438Z",
+        "end": "2025-11-28T08:23:52.779Z",
+        "duration": 126341
       },
       "screenshots": [
         {
           "height": 720,
           "name": null,
-          "path": "/home/crio-user/workspace/keerthikothakalva1729-ME_BUILDOUT_QTIFY_V2/assessment/cypress/screenshots/spec.cy.js/Buildout Qtify v2 -- Should contain logo, search bar, and a button -- before each hook (failed).png",
-          "takenAt": "2025-11-27T14:34:46.650Z",
+          "path": "/home/crio-user/workspace/keerthikothakalva1729-ME_BUILDOUT_QTIFY_V2/assessment/cypress/screenshots/spec.cy.js/Buildout Qtify v2 -- Navbar -- Should contain logo, search bar, and a button (failed).png",
+          "takenAt": "2025-11-28T08:22:02.542Z",
+          "width": 1280
+        },
+        {
+          "height": 720,
+          "name": null,
+          "path": "/home/crio-user/workspace/keerthikothakalva1729-ME_BUILDOUT_QTIFY_V2/assessment/cypress/screenshots/spec.cy.js/Buildout Qtify v2 -- Navbar -- should check if the logo is vertically centered and has space to its left (failed).png",
+          "takenAt": "2025-11-28T08:22:12.870Z",
+          "width": 1280
+        },
+        {
+          "height": 720,
+          "name": null,
+          "path": "/home/crio-user/workspace/keerthikothakalva1729-ME_BUILDOUT_QTIFY_V2/assessment/cypress/screenshots/spec.cy.js/Buildout Qtify v2 -- Navbar -- should check the search bar inside Navbar should contain the placeholder keyword 'search' inside it (failed).png",
+          "takenAt": "2025-11-28T08:22:21.734Z",
+          "width": 1280
+        },
+        {
+          "height": 720,
+          "name": null,
+          "path": "/home/crio-user/workspace/keerthikothakalva1729-ME_BUILDOUT_QTIFY_V2/assessment/cypress/screenshots/spec.cy.js/Buildout Qtify v2 -- Navbar -- should check if the button has a variant of black background (failed).png",
+          "takenAt": "2025-11-28T08:22:31.581Z",
+          "width": 1280
+        },
+        {
+          "height": 720,
+          "name": null,
+          "path": "/home/crio-user/workspace/keerthikothakalva1729-ME_BUILDOUT_QTIFY_V2/assessment/cypress/screenshots/spec.cy.js/Buildout Qtify v2 -- Navbar -- should check if the button's text color is a variant of green (failed).png",
+          "takenAt": "2025-11-28T08:22:40.028Z",
+          "width": 1280
+        },
+        {
+          "height": 720,
+          "name": null,
+          "path": "/home/crio-user/workspace/keerthikothakalva1729-ME_BUILDOUT_QTIFY_V2/assessment/cypress/screenshots/spec.cy.js/Buildout Qtify v2 -- Navbar -- should check if the button has some border-radius (failed).png",
+          "takenAt": "2025-11-28T08:22:53.072Z",
+          "width": 1280
+        },
+        {
+          "height": 720,
+          "name": null,
+          "path": "/home/crio-user/workspace/keerthikothakalva1729-ME_BUILDOUT_QTIFY_V2/assessment/cypress/screenshots/spec.cy.js/Buildout Qtify v2 -- Navbar -- should check if hovering on the button changes the cursor to a pointer (failed).png",
+          "takenAt": "2025-11-28T08:22:59.420Z",
+          "width": 1280
+        },
+        {
+          "height": 720,
+          "name": null,
+          "path": "/home/crio-user/workspace/keerthikothakalva1729-ME_BUILDOUT_QTIFY_V2/assessment/cypress/screenshots/spec.cy.js/Buildout Qtify v2 -- Navbar -- should check if the button is styled with 'Poppins' font (failed).png",
+          "takenAt": "2025-11-28T08:23:05.560Z",
+          "width": 1280
+        },
+        {
+          "height": 720,
+          "name": null,
+          "path": "/home/crio-user/workspace/keerthikothakalva1729-ME_BUILDOUT_QTIFY_V2/assessment/cypress/screenshots/spec.cy.js/Buildout Qtify v2 -- Hero Section Tests -- should find the parent element with 100 Thousand Songs, ad-free text (case-insensitive) and an image (failed).png",
+          "takenAt": "2025-11-28T08:23:13.593Z",
+          "width": 1280
+        },
+        {
+          "height": 720,
+          "name": null,
+          "path": "/home/crio-user/workspace/keerthikothakalva1729-ME_BUILDOUT_QTIFY_V2/assessment/cypress/screenshots/spec.cy.js/Buildout Qtify v2 -- Hero Section Tests -- should check the background color of the parent element (failed).png",
+          "takenAt": "2025-11-28T08:23:22.186Z",
+          "width": 1280
+        },
+        {
+          "height": 720,
+          "name": null,
+          "path": "/home/crio-user/workspace/keerthikothakalva1729-ME_BUILDOUT_QTIFY_V2/assessment/cypress/screenshots/spec.cy.js/Buildout Qtify v2 -- Cards Tests -- should match the count of top, and new album cards with their respective API responses (failed).png",
+          "takenAt": "2025-11-28T08:23:28.712Z",
+          "width": 1280
+        },
+        {
+          "height": 720,
+          "name": null,
+          "path": "/home/crio-user/workspace/keerthikothakalva1729-ME_BUILDOUT_QTIFY_V2/assessment/cypress/screenshots/spec.cy.js/Buildout Qtify v2 -- Albums Section tests -- should show cards for Top and New Albums and verify the 'Show All' functionality (failed).png",
+          "takenAt": "2025-11-28T08:23:35.492Z",
+          "width": 1280
+        },
+        {
+          "height": 720,
+          "name": null,
+          "path": "/home/crio-user/workspace/keerthikothakalva1729-ME_BUILDOUT_QTIFY_V2/assessment/cypress/screenshots/spec.cy.js/Buildout Qtify v2 -- Slider functionality tests -- should verify if the first two albums are not visible after clicking the slider's next button 4 times (failed).png",
+          "takenAt": "2025-11-28T08:23:42.454Z",
+          "width": 1280
+        },
+        {
+          "height": 720,
+          "name": null,
+          "path": "/home/crio-user/workspace/keerthikothakalva1729-ME_BUILDOUT_QTIFY_V2/assessment/cypress/screenshots/spec.cy.js/Buildout Qtify v2 -- Songs test -- should match the count of song cards with their respective API responses (failed).png",
+          "takenAt": "2025-11-28T08:23:49.646Z",
           "width": 1280
         }
       ],
@@ -142,13 +233,13 @@
         "relative": "cypress/e2e/spec.cy.js"
       },
       "stats": {
-        "duration": 694,
-        "endedAt": "2025-11-27T14:34:47.204Z",
-        "failures": 1,
+        "duration": 126340,
+        "endedAt": "2025-11-28T08:23:52.765Z",
+        "failures": 14,
         "passes": 0,
         "pending": 0,
-        "skipped": 13,
-        "startedAt": "2025-11-27T14:34:46.510Z",
+        "skipped": 0,
+        "startedAt": "2025-11-28T08:21:46.425Z",
         "suites": 7,
         "tests": 14
       },
@@ -159,8 +250,8 @@
               "state": "failed"
             }
           ],
-          "displayError": "CypressError: `cy.visit()` failed trying to load:\n\nhttps://qtify1-b4zqel2fs-keerthikothakalva1729s-projects.vercel.app/\n\nThe response we received from your web server was:\n\n  > 401: Unauthorized\n\nThis was considered a failure because the status code was not `2xx`.\n\nIf you do not want status codes to cause failures pass the option: `failOnStatusCode: false`\n\nBecause this error occurred during a `before each` hook we are skipping the remaining tests in the current suite: `Buildout Qtify v2`\n    at <unknown> (http://localhost:46483/__cypress/runner/cypress_runner.js:131591:76)\n    at visitFailedByErr (http://localhost:46483/__cypress/runner/cypress_runner.js:131006:12)\n    at <unknown> (http://localhost:46483/__cypress/runner/cypress_runner.js:131574:13)\n    at tryCatcher (http://localhost:46483/__cypress/runner/cypress_runner.js:1830:23)\n    at Promise._settlePromiseFromHandler (http://localhost:46483/__cypress/runner/cypress_runner.js:1542:31)\n    at Promise._settlePromise (http://localhost:46483/__cypress/runner/cypress_runner.js:1599:18)\n    at Promise._settlePromise0 (http://localhost:46483/__cypress/runner/cypress_runner.js:1644:10)\n    at Promise._settlePromises (http://localhost:46483/__cypress/runner/cypress_runner.js:1720:18)\n    at _drainQueueStep (http://localhost:46483/__cypress/runner/cypress_runner.js:2430:12)\n    at _drainQueue (http://localhost:46483/__cypress/runner/cypress_runner.js:2423:9)\n    at Async._drainQueues (http://localhost:46483/__cypress/runner/cypress_runner.js:2439:5)\n    at Async.drainQueues (http://localhost:46483/__cypress/runner/cypress_runner.js:2309:14)\nFrom Your Spec Code:\n    at Context.eval (webpack://buildout-qtify-v2/./cypress/e2e/spec.cy.js:3:9)",
-          "duration": 585,
+          "displayError": "Error: The following error originated from your application code, not from Cypress.\n\n  > Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n\nWhen Cypress detects uncaught errors originating from your application it will automatically fail the current test.\n\nThis behavior is configurable, and you can choose to turn this off by listening to the `uncaught:exception` event.\n\nhttps://on.cypress.io/uncaught-exception-from-application\n    at rJ (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:46975)\n    at ik (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:100333)\n    at sA (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:140374)\n    at <unknown> (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:135220)\n    at sN (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:135321)\n    at cu (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:169769)\n    at MessagePort.P (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:8528)",
+          "duration": 13121,
           "state": "failed",
           "title": [
             "Buildout Qtify v2",
@@ -171,12 +262,12 @@
         {
           "attempts": [
             {
-              "state": "skipped"
+              "state": "failed"
             }
           ],
-          "displayError": null,
-          "duration": 0,
-          "state": "skipped",
+          "displayError": "Error: The following error originated from your application code, not from Cypress.\n\n  > Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n\nWhen Cypress detects uncaught errors originating from your application it will automatically fail the current test.\n\nThis behavior is configurable, and you can choose to turn this off by listening to the `uncaught:exception` event.\n\nhttps://on.cypress.io/uncaught-exception-from-application\n    at rJ (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:46975)\n    at ik (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:100333)\n    at sA (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:140374)\n    at <unknown> (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:135220)\n    at sN (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:135321)\n    at cu (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:169769)\n    at MessagePort.P (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:8528)",
+          "duration": 9904,
+          "state": "failed",
           "title": [
             "Buildout Qtify v2",
             "Navbar",
@@ -186,12 +277,12 @@
         {
           "attempts": [
             {
-              "state": "skipped"
+              "state": "failed"
             }
           ],
-          "displayError": null,
-          "duration": 0,
-          "state": "skipped",
+          "displayError": "Error: The following error originated from your application code, not from Cypress.\n\n  > Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n\nWhen Cypress detects uncaught errors originating from your application it will automatically fail the current test.\n\nThis behavior is configurable, and you can choose to turn this off by listening to the `uncaught:exception` event.\n\nhttps://on.cypress.io/uncaught-exception-from-application\n    at rJ (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:46975)\n    at ik (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:100333)\n    at sA (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:140374)\n    at <unknown> (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:135220)\n    at sN (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:135321)\n    at cu (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:169769)\n    at MessagePort.P (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:8528)",
+          "duration": 8822,
+          "state": "failed",
           "title": [
             "Buildout Qtify v2",
             "Navbar",
@@ -201,12 +292,12 @@
         {
           "attempts": [
             {
-              "state": "skipped"
+              "state": "failed"
             }
           ],
-          "displayError": null,
-          "duration": 0,
-          "state": "skipped",
+          "displayError": "Error: The following error originated from your application code, not from Cypress.\n\n  > Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n\nWhen Cypress detects uncaught errors originating from your application it will automatically fail the current test.\n\nThis behavior is configurable, and you can choose to turn this off by listening to the `uncaught:exception` event.\n\nhttps://on.cypress.io/uncaught-exception-from-application\n    at rJ (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:46975)\n    at ik (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:100333)\n    at sA (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:140374)\n    at <unknown> (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:135220)\n    at sN (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:135321)\n    at cu (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:169769)\n    at MessagePort.P (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:8528)",
+          "duration": 9961,
+          "state": "failed",
           "title": [
             "Buildout Qtify v2",
             "Navbar",
@@ -216,12 +307,12 @@
         {
           "attempts": [
             {
-              "state": "skipped"
+              "state": "failed"
             }
           ],
-          "displayError": null,
-          "duration": 0,
-          "state": "skipped",
+          "displayError": "Error: The following error originated from your application code, not from Cypress.\n\n  > Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n\nWhen Cypress detects uncaught errors originating from your application it will automatically fail the current test.\n\nThis behavior is configurable, and you can choose to turn this off by listening to the `uncaught:exception` event.\n\nhttps://on.cypress.io/uncaught-exception-from-application\n    at rJ (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:46975)\n    at ik (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:100333)\n    at sA (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:140374)\n    at <unknown> (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:135220)\n    at sN (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:135321)\n    at cu (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:169769)\n    at MessagePort.P (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:8528)",
+          "duration": 8948,
+          "state": "failed",
           "title": [
             "Buildout Qtify v2",
             "Navbar",
@@ -231,12 +322,12 @@
         {
           "attempts": [
             {
-              "state": "skipped"
+              "state": "failed"
             }
           ],
-          "displayError": null,
-          "duration": 0,
-          "state": "skipped",
+          "displayError": "Error: The following error originated from your application code, not from Cypress.\n\n  > Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n\nWhen Cypress detects uncaught errors originating from your application it will automatically fail the current test.\n\nThis behavior is configurable, and you can choose to turn this off by listening to the `uncaught:exception` event.\n\nhttps://on.cypress.io/uncaught-exception-from-application\n    at rJ (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:46975)\n    at ik (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:100333)\n    at sA (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:140374)\n    at <unknown> (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:135220)\n    at sN (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:135321)\n    at cu (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:169769)\n    at MessagePort.P (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:8528)",
+          "duration": 12522,
+          "state": "failed",
           "title": [
             "Buildout Qtify v2",
             "Navbar",
@@ -246,12 +337,12 @@
         {
           "attempts": [
             {
-              "state": "skipped"
+              "state": "failed"
             }
           ],
-          "displayError": null,
-          "duration": 0,
-          "state": "skipped",
+          "displayError": "Error: The following error originated from your application code, not from Cypress.\n\n  > Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n\nWhen Cypress detects uncaught errors originating from your application it will automatically fail the current test.\n\nThis behavior is configurable, and you can choose to turn this off by listening to the `uncaught:exception` event.\n\nhttps://on.cypress.io/uncaught-exception-from-application\n    at rJ (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:46975)\n    at ik (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:100333)\n    at sA (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:140374)\n    at <unknown> (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:135220)\n    at sN (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:135321)\n    at cu (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:169769)\n    at MessagePort.P (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:8528)",
+          "duration": 6168,
+          "state": "failed",
           "title": [
             "Buildout Qtify v2",
             "Navbar",
@@ -261,12 +352,12 @@
         {
           "attempts": [
             {
-              "state": "skipped"
+              "state": "failed"
             }
           ],
-          "displayError": null,
-          "duration": 0,
-          "state": "skipped",
+          "displayError": "Error: The following error originated from your application code, not from Cypress.\n\n  > Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n\nWhen Cypress detects uncaught errors originating from your application it will automatically fail the current test.\n\nThis behavior is configurable, and you can choose to turn this off by listening to the `uncaught:exception` event.\n\nhttps://on.cypress.io/uncaught-exception-from-application\n    at rJ (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:46975)\n    at ik (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:100333)\n    at sA (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:140374)\n    at <unknown> (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:135220)\n    at sN (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:135321)\n    at cu (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:169769)\n    at MessagePort.P (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:8528)",
+          "duration": 6140,
+          "state": "failed",
           "title": [
             "Buildout Qtify v2",
             "Navbar",
@@ -276,12 +367,12 @@
         {
           "attempts": [
             {
-              "state": "skipped"
+              "state": "failed"
             }
           ],
-          "displayError": null,
-          "duration": 0,
-          "state": "skipped",
+          "displayError": "Error: The following error originated from your application code, not from Cypress.\n\n  > Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n\nWhen Cypress detects uncaught errors originating from your application it will automatically fail the current test.\n\nThis behavior is configurable, and you can choose to turn this off by listening to the `uncaught:exception` event.\n\nhttps://on.cypress.io/uncaught-exception-from-application\n    at rJ (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:46975)\n    at ik (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:100333)\n    at sA (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:140374)\n    at <unknown> (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:135220)\n    at sN (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:135321)\n    at cu (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:169769)\n    at MessagePort.P (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:8528)",
+          "duration": 8006,
+          "state": "failed",
           "title": [
             "Buildout Qtify v2",
             "Hero Section Tests",
@@ -291,12 +382,12 @@
         {
           "attempts": [
             {
-              "state": "skipped"
+              "state": "failed"
             }
           ],
-          "displayError": null,
-          "duration": 0,
-          "state": "skipped",
+          "displayError": "Error: The following error originated from your application code, not from Cypress.\n\n  > Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n\nWhen Cypress detects uncaught errors originating from your application it will automatically fail the current test.\n\nThis behavior is configurable, and you can choose to turn this off by listening to the `uncaught:exception` event.\n\nhttps://on.cypress.io/uncaught-exception-from-application\n    at rJ (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:46975)\n    at ik (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:100333)\n    at sA (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:140374)\n    at <unknown> (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:135220)\n    at sN (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:135321)\n    at cu (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:169769)\n    at MessagePort.P (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:8528)",
+          "duration": 8524,
+          "state": "failed",
           "title": [
             "Buildout Qtify v2",
             "Hero Section Tests",
@@ -306,12 +397,12 @@
         {
           "attempts": [
             {
-              "state": "skipped"
+              "state": "failed"
             }
           ],
-          "displayError": null,
-          "duration": 0,
-          "state": "skipped",
+          "displayError": "Error: The following error originated from your application code, not from Cypress.\n\n  > Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n\nWhen Cypress detects uncaught errors originating from your application it will automatically fail the current test.\n\nThis behavior is configurable, and you can choose to turn this off by listening to the `uncaught:exception` event.\n\nhttps://on.cypress.io/uncaught-exception-from-application\n    at rJ (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:46975)\n    at ik (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:100333)\n    at sA (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:140374)\n    at <unknown> (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:135220)\n    at sN (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:135321)\n    at cu (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:169769)\n    at MessagePort.P (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:8528)",
+          "duration": 6411,
+          "state": "failed",
           "title": [
             "Buildout Qtify v2",
             "Cards Tests",
@@ -321,12 +412,12 @@
         {
           "attempts": [
             {
-              "state": "skipped"
+              "state": "failed"
             }
           ],
-          "displayError": null,
-          "duration": 0,
-          "state": "skipped",
+          "displayError": "Error: The following error originated from your application code, not from Cypress.\n\n  > Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n\nWhen Cypress detects uncaught errors originating from your application it will automatically fail the current test.\n\nThis behavior is configurable, and you can choose to turn this off by listening to the `uncaught:exception` event.\n\nhttps://on.cypress.io/uncaught-exception-from-application\n    at rJ (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:46975)\n    at ik (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:100333)\n    at sA (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:140374)\n    at <unknown> (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:135220)\n    at sN (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:135321)\n    at cu (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:169769)\n    at MessagePort.P (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:8528)",
+          "duration": 6792,
+          "state": "failed",
           "title": [
             "Buildout Qtify v2",
             "Albums Section tests",
@@ -336,12 +427,12 @@
         {
           "attempts": [
             {
-              "state": "skipped"
+              "state": "failed"
             }
           ],
-          "displayError": null,
-          "duration": 0,
-          "state": "skipped",
+          "displayError": "Error: The following error originated from your application code, not from Cypress.\n\n  > Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n\nWhen Cypress detects uncaught errors originating from your application it will automatically fail the current test.\n\nThis behavior is configurable, and you can choose to turn this off by listening to the `uncaught:exception` event.\n\nhttps://on.cypress.io/uncaught-exception-from-application\n    at rJ (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:46975)\n    at ik (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:100333)\n    at sA (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:140374)\n    at <unknown> (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:135220)\n    at sN (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:135321)\n    at cu (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:169769)\n    at MessagePort.P (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:8528)",
+          "duration": 6895,
+          "state": "failed",
           "title": [
             "Buildout Qtify v2",
             "Slider functionality tests",
@@ -351,12 +442,12 @@
         {
           "attempts": [
             {
-              "state": "skipped"
+              "state": "failed"
             }
           ],
-          "displayError": null,
-          "duration": 0,
-          "state": "skipped",
+          "displayError": "Error: The following error originated from your application code, not from Cypress.\n\n  > Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n\nWhen Cypress detects uncaught errors originating from your application it will automatically fail the current test.\n\nThis behavior is configurable, and you can choose to turn this off by listening to the `uncaught:exception` event.\n\nhttps://on.cypress.io/uncaught-exception-from-application\n    at rJ (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:46975)\n    at ik (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:100333)\n    at sA (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:140374)\n    at <unknown> (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:135220)\n    at sN (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:135321)\n    at cu (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:169769)\n    at MessagePort.P (https://vercel.com/_next/static/chunks/cc58d5d32267d43b.js?dpl=dpl_4zyNrnBZ7hJiivX5uRHN6ByUGJFE:73:8528)",
+          "duration": 8357,
+          "state": "failed",
           "title": [
             "Buildout Qtify v2",
             "Songs test",
@@ -367,12 +458,12 @@
       "video": null
     }
   ],
-  "startedTestsAt": "2025-11-27T14:34:46.510Z",
-  "totalDuration": 694,
-  "totalFailed": 1,
+  "startedTestsAt": "2025-11-28T08:21:46.425Z",
+  "totalDuration": 126340,
+  "totalFailed": 14,
   "totalPassed": 0,
   "totalPending": 0,
-  "totalSkipped": 13,
+  "totalSkipped": 0,
   "totalSuites": 7,
   "totalTests": 14
 }
